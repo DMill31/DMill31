@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- I'm currently working towards my masters in Data Analytics
+- I'm currently learning about Web Scraping and NLP
