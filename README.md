@@ -15,4 +15,25 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- I'm currently working towards my masters in Data Analytics
+**D. Miller**
+
+M.S. Data Analytics | B.S. Mathematics | Computer Science Minor
+
+I'm a data analytics graduate student with a background in mathematics and computer science, interested in data analysis, machine learning, statistical modeling, and data visualization.
+
+**Technical Skills**
+
+ Python · SQL · Pandas · NumPy · Scikit-learn · Tableau · Power BI · Java · Git · Jupyter
+ 
+ **Featured Projects**
+ 
+- 🎬 Movie Success Prediction
+- 📊 Tableau Data Visualization
+- 📈 Medical Cost Regression
+- ⚡ Real-Time Streaming Analytics
+
+**Education**
+
+M.S. Data Analytics — Northwest Missouri State University
+
+B.S. Mathematics, Computer Science Minor — UWM
